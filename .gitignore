@@ -1,0 +1,5 @@
+/.idea/
+/Ch03-Collaboration.iml
+
+# Ignore the output directory.
+out/
